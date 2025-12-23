@@ -1,0 +1,1983 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Dr. Marco Antonio | Advocacia de Alto Valor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+/* ===== VARIÁVEIS DE DESIGN PREMIUM ===== */
+:root {
+    --gold: #D4AF37;
+    --gold-light: #F4E4A6;
+    --gold-glow: rgba(212, 175, 55, 0.4);
+    --brown-dark: #1A120B;
+    --brown-medium: #3C2A21;
+    --brown-light: #D5CEA3;
+    --cream: #E5E5CB;
+    --cream-light: #F5F5E6;
+    --dark-bg: #0F0A05;
+    --dark-card: #1A120B;
+    --dark-border: #2A1E12;
+    --white: #FFFFFF;
+    --gray-light: #E8E8E8;
+    --gray: #A0A0A0;
+    --glass: rgba(229, 229, 203, 0.08);
+    --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* ===== RESET & BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, var(--brown-dark) 0%, #2A1E12 25%, #3C2A21 50%, #2A1E12 75%, var(--brown-dark) 100%);
+    color: var(--cream);
+    line-height: 1.6;
+    overflow-x: hidden;
+    min-height: 100vh;
+    position: relative;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== ILUMINAÇÃO DE FUNDO ===== */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.18) 0%, transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(213, 206, 163, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 40% 80%, rgba(60, 42, 33, 0.15) 0%, transparent 50%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--cream);
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+    width: 100%;
+}
+
+/* ===== TIPOGRAFIA PREMIUM ===== */
+.section-title {
+    font-size: 3.5rem;
+    margin-bottom: 3.5rem;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -12px;
+    left: 0;
+    width: 80px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+}
+
+.highlight {
+    color: var(--gold);
+    position: relative;
+    text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+.highlight::before {
+    content: '';
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background: var(--gold-glow);
+    z-index: -1;
+}
+
+/* ===== COMPONENTES PREMIUM ===== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 18px 42px;
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    background: transparent;
+    cursor: pointer;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: var(--gold);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+    z-index: 0;
+}
+
+.btn:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+.btn:hover {
+    color: var(--brown-dark);
+    box-shadow: 0 10px 30px var(--gold-glow), 0 0 40px rgba(212, 175, 55, 0.2);
+    border-color: transparent;
+}
+
+.btn span {
+    position: relative;
+    z-index: 1;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--gold) 0%, #B8941F 100%);
+    color: var(--brown-dark);
+    border: none;
+    text-shadow: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #B8941F 0%, var(--gold) 100%);
+    color: var(--brown-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px var(--gold-glow), 0 0 60px rgba(212, 175, 55, 0.3);
+}
+
+.card {
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    padding: 48px;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    border-radius: 8px;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    transition: left 0.6s;
+}
+
+.card:hover::before {
+    left: 100%;
+}
+
+.card:hover {
+    border-color: var(--gold);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 80px rgba(212, 175, 55, 0.15);
+}
+
+/* ===== DETALHES EM DOURADO ===== */
+.gold-divider {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 60px 0;
+    border: none;
+}
+
+.gold-border {
+    border: 2px solid var(--gold);
+    border-radius: 4px;
+    position: relative;
+}
+
+.gold-border::after {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 6px;
+    pointer-events: none;
+}
+
+/* ===== HEADER PREMIUM ===== */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(26, 18, 11, 0.98);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+    padding: 18px 0;
+    transition: var(--transition);
+}
+
+.header.scrolled {
+    padding: 12px 0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    background: rgba(26, 18, 11, 0.98);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--cream);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 1001;
+}
+
+.logo i {
+    color: var(--gold);
+    font-size: 1.5rem;
+}
+
+.logo span {
+    color: var(--gold);
+    position: relative;
+}
+
+.logo span::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: var(--gold);
+}
+
+/* ===== MENU MOBILE ===== */
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--gold);
+    font-size: 1.8rem;
+    cursor: pointer;
+    padding: 8px;
+    z-index: 1001;
+    transition: var(--transition);
+}
+
+.mobile-menu-btn:hover {
+    color: var(--cream);
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-links a {
+    color: var(--cream-light);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+    transition: var(--transition);
+    position: relative;
+    padding: 8px 0;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--gold);
+    transition: width 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* ===== HERO SECTION PREMIUM ===== */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding-top: 100px;
+    padding-bottom: 40px;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 60px;
+    align-items: center;
+    width: 100%;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero h1 {
+    font-size: 4.2rem;
+    margin-bottom: 24px;
+    line-height: 1.1;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.hero-subtitle {
+    font-size: 1.3rem;
+    color: var(--brown-light);
+    margin-bottom: 40px;
+    max-width: 600px;
+    line-height: 1.8;
+}
+
+.hero-image-container {
+    position: relative;
+    z-index: 2;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-image-frame {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: -20px 20px 60px rgba(0, 0, 0, 0.6), 
+                0 0 0 2px rgba(212, 175, 55, 0.1),
+                0 0 80px rgba(212, 175, 55, 0.2);
+    border: 3px solid var(--gold);
+}
+
+.hero-image-frame::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, 
+                rgba(212, 175, 55, 0.1) 0%,
+                rgba(212, 175, 55, 0.05) 50%,
+                transparent 100%);
+    z-index: 2;
+    pointer-events: none;
+}
+
+.hero-image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(1.05) contrast(1.1);
+    transition: transform 0.5s ease;
+}
+
+.hero-image-frame:hover img {
+    transform: scale(1.03);
+}
+
+.hero-image-decoration {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    width: 100px;
+    height: 100px;
+    background: var(--gold);
+    opacity: 0.1;
+    border-radius: 20px;
+    transform: rotate(45deg);
+    z-index: 1;
+}
+
+.hero-cta {
+    display: flex;
+    gap: 20px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+/* ===== AUTHORITY SECTION ===== */
+.authority {
+    padding: 100px 0;
+    background: rgba(26, 18, 11, 0.7);
+    position: relative;
+}
+
+.authority::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.stat-card {
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(60, 42, 33, 0.4);
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    border-radius: 12px;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 0;
+    background: var(--gold);
+    transition: height 0.6s;
+}
+
+.stat-card:hover::before {
+    height: 100%;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.stat-number {
+    font-size: 3.5rem;
+    font-weight: 300;
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    margin-bottom: 10px;
+    display: block;
+    text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+.stat-label {
+    color: var(--brown-light);
+    font-size: 0.9rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.credentials {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.credential-item {
+    padding: 30px;
+    border-left: 3px solid var(--gold);
+    background: rgba(60, 42, 33, 0.3);
+    backdrop-filter: blur(5px);
+    border-radius: 8px;
+    transition: var(--transition);
+}
+
+.credential-item:hover {
+    background: rgba(60, 42, 33, 0.5);
+    transform: translateY(-5px);
+}
+
+.credential-item i {
+    color: var(--gold);
+    font-size: 2rem;
+    margin-bottom: 20px;
+    display: block;
+}
+
+/* ===== SERVICES SECTION ===== */
+.services {
+    padding: 100px 0;
+    position: relative;
+}
+
+.services::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.service-icon {
+    font-size: 2.8rem;
+    color: var(--gold);
+    margin-bottom: 24px;
+    display: inline-block;
+    padding: 20px;
+    background: rgba(212, 175, 55, 0.1);
+    border-radius: 12px;
+}
+
+.service-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 16px;
+    color: var(--cream);
+}
+
+.service-card p {
+    color: var(--brown-light);
+    margin-bottom: 24px;
+    line-height: 1.8;
+}
+
+.service-features {
+    list-style: none;
+    margin-top: 24px;
+}
+
+.service-features li {
+    color: var(--cream-light);
+    margin-bottom: 12px;
+    padding-left: 28px;
+    position: relative;
+}
+
+.service-features li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* ===== CONVERSION SECTION ===== */
+.conversion {
+    padding: 100px 0;
+    background: linear-gradient(135deg, rgba(26, 18, 11, 0.95) 0%, rgba(60, 42, 33, 0.8) 100%);
+    position: relative;
+}
+
+.conversion::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.conversion-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.conversion h2 {
+    font-size: 3.2rem;
+    margin-bottom: 24px;
+}
+
+.conversion p {
+    font-size: 1.2rem;
+    color: var(--brown-light);
+    margin-bottom: 48px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ===== SCHEDULING SECTION ===== */
+.scheduling {
+    padding: 100px 0;
+    position: relative;
+}
+
+.scheduling::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 70% 30%, rgba(213, 206, 163, 0.08) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.scheduling-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--cream-light);
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 16px 18px;
+    background: rgba(60, 42, 33, 0.4);
+    border: 1px solid var(--dark-border);
+    color: var(--cream);
+    font-size: 1rem;
+    font-family: 'Inter', sans-serif;
+    transition: var(--transition);
+    border-radius: 6px;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px var(--gold-glow);
+    background: rgba(60, 42, 33, 0.6);
+}
+
+select.form-control {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23D4AF37' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 12px;
+    padding-right: 40px;
+}
+
+.payment-info {
+    background: rgba(26, 18, 11, 0.85);
+    border: 1px solid var(--dark-border);
+    padding: 40px;
+    backdrop-filter: blur(15px);
+    border-radius: 12px;
+}
+
+.payment-methods {
+    margin-top: 32px;
+}
+
+.payment-method {
+    background: rgba(60, 42, 33, 0.4);
+    padding: 24px;
+    margin-bottom: 20px;
+    border: 1px solid var(--dark-border);
+    transition: var(--transition);
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.payment-method::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 0;
+    background: var(--gold);
+    transition: height 0.4s;
+}
+
+.payment-method:hover::before {
+    height: 100%;
+}
+
+.payment-method:hover {
+    border-color: var(--gold);
+    background: rgba(60, 42, 33, 0.6);
+    transform: translateX(5px);
+}
+
+.payment-method h4 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    color: var(--gold);
+    font-size: 1.3rem;
+}
+
+/* ===== FOOTER PREMIUM ===== */
+.footer {
+    background: #0F0A05;
+    padding: 60px 0 30px;
+    border-top: 1px solid var(--dark-border);
+    position: relative;
+}
+
+.footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-col h4 {
+    color: var(--gold);
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-col h4::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background: var(--gold);
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: var(--brown-light);
+    text-decoration: none;
+    transition: var(--transition);
+    display: inline-block;
+    font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+    padding-left: 8px;
+}
+
+.contact-info {
+    color: var(--brown-light);
+    line-height: 1.8;
+    font-size: 0.95rem;
+}
+
+.contact-info i {
+    color: var(--gold);
+    margin-right: 12px;
+    width: 20px;
+    text-align: center;
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid var(--dark-border);
+    color: var(--brown-light);
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+/* ===== WHATSAPP FLOATING PREMIUM ===== */
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+.whatsapp-main {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    cursor: pointer;
+    box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4),
+                0 0 0 2px rgba(212, 175, 55, 0.3);
+    transition: var(--transition);
+    position: relative;
+    animation: pulse 2s infinite;
+    touch-action: manipulation;
+}
+
+.whatsapp-main:hover {
+    transform: scale(1.15);
+    box-shadow: 0 12px 40px rgba(37, 211, 102, 0.5),
+                0 0 0 3px rgba(212, 175, 55, 0.4);
+}
+
+.whatsapp-profile {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+    overflow: hidden;
+    background: var(--dark-card);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.whatsapp-profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.whatsapp-menu {
+    position: absolute;
+    bottom: 80px;
+    right: 0;
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    padding: 20px;
+    border-radius: 16px;
+    min-width: 280px;
+    max-width: 90vw;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: var(--transition);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(15px);
+}
+
+.whatsapp-menu::before {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    right: 20px;
+    width: 16px;
+    height: 16px;
+    background: var(--dark-card);
+    border-right: 1px solid var(--dark-border);
+    border-bottom: 1px solid var(--dark-border);
+    transform: rotate(45deg);
+}
+
+.whatsapp-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--dark-border);
+}
+
+.whatsapp-header img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+    object-fit: cover;
+}
+
+.whatsapp-header h4 {
+    color: var(--cream);
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.whatsapp-header p {
+    color: var(--brown-light);
+    font-size: 0.8rem;
+}
+
+.whatsapp-status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 4px;
+}
+
+.whatsapp-status i {
+    color: #25D366;
+    font-size: 0.7rem;
+}
+
+.whatsapp-status span {
+    color: var(--brown-light);
+    font-size: 0.75rem;
+}
+
+.whatsapp-float:hover .whatsapp-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.whatsapp-menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    color: var(--cream);
+    text-decoration: none;
+    border-radius: 10px;
+    transition: var(--transition);
+    margin-bottom: 8px;
+    background: rgba(60, 42, 33, 0.3);
+    border: 1px solid transparent;
+    font-size: 0.9rem;
+}
+
+.whatsapp-menu a:last-child {
+    margin-bottom: 0;
+}
+
+.whatsapp-menu a:hover {
+    background: rgba(212, 175, 55, 0.15);
+    color: var(--gold);
+    border-color: rgba(212, 175, 55, 0.3);
+    transform: translateX(5px);
+}
+
+.whatsapp-menu a i {
+    width: 20px;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.whatsapp-menu a div {
+    flex: 1;
+}
+
+.whatsapp-menu a strong {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 2px;
+}
+
+.whatsapp-menu a small {
+    display: block;
+    color: var(--brown-light);
+    font-size: 0.75rem;
+}
+
+/* ===== ANIMAÇÕES ===== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4),
+                    0 0 0 2px rgba(212, 175, 55, 0.3);
+    }
+    50% {
+        box-shadow: 0 8px 30px rgba(37, 211, 102, 0.6),
+                    0 0 0 3px rgba(212, 175, 55, 0.4);
+    }
+    100% {
+        box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4),
+                    0 0 0 2px rgba(212, 175, 55, 0.3);
+    }
+}
+
+.fade-in {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* ===== RESPONSIVIDADE PREMIUM ===== */
+@media (max-width: 1200px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .hero-image-container {
+        height: 500px;
+        order: -1;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    .hero-image-frame {
+        max-width: 100%;
+    }
+    
+    .hero h1 {
+        font-size: 3.5rem;
+        text-align: center;
+    }
+    
+    .hero-subtitle {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .hero-cta {
+        justify-content: center;
+    }
+    
+    .section-title {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 1024px) {
+    .stats-grid,
+    .credentials,
+    .services-grid,
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .scheduling-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .hero h1 {
+        font-size: 3rem;
+    }
+    
+    .section-title {
+        font-size: 2.8rem;
+    }
+    
+    .container {
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Mobile Menu */
+    .mobile-menu-btn {
+        display: block;
+    }
+    
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        max-width: 320px;
+        height: 100vh;
+        background: rgba(26, 18, 11, 0.98);
+        backdrop-filter: blur(20px);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        transition: var(--transition);
+        z-index: 1000;
+        border-left: 1px solid rgba(212, 175, 55, 0.2);
+        padding: 80px 20px 40px;
+    }
+    
+    .nav-links.active {
+        right: 0;
+    }
+    
+    .nav-links a {
+        font-size: 1.1rem;
+        padding: 10px 0;
+    }
+    
+    .menu-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(15, 10, 5, 0.8);
+        backdrop-filter: blur(5px);
+        z-index: 999;
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+    }
+    
+    .menu-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    .hero {
+        padding-top: 90px;
+        min-height: auto;
+        padding-bottom: 60px;
+    }
+    
+    .hero-container {
+        gap: 30px;
+    }
+    
+    .hero-image-container {
+        height: 350px;
+        max-width: 400px;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+        line-height: 1.2;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+        line-height: 1.7;
+    }
+    
+    .hero-cta,
+    .cta-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .btn {
+        width: 100%;
+        justify-content: center;
+        padding: 16px 24px;
+        font-size: 0.95rem;
+    }
+    
+    .stats-grid,
+    .credentials,
+    .services-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .section-title {
+        font-size: 2.2rem;
+        text-align: center;
+        margin-bottom: 2.5rem;
+    }
+    
+    .section-title::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .card {
+        padding: 30px 20px;
+    }
+    
+    .authority,
+    .services,
+    .conversion,
+    .scheduling {
+        padding: 70px 0;
+    }
+    
+    .stat-card {
+        padding: 30px 15px;
+    }
+    
+    .stat-number {
+        font-size: 2.8rem;
+    }
+    
+    .conversion h2 {
+        font-size: 2.2rem;
+    }
+    
+    .conversion p {
+        font-size: 1.1rem;
+    }
+    
+    .payment-info {
+        padding: 30px 20px;
+    }
+    
+    .payment-method {
+        padding: 20px;
+    }
+    
+    .footer {
+        padding: 50px 0 25px;
+    }
+    
+    .whatsapp-float {
+        bottom: 15px;
+        right: 15px;
+    }
+    
+    .whatsapp-main {
+        width: 56px;
+        height: 56px;
+        font-size: 24px;
+    }
+    
+    .whatsapp-profile {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .whatsapp-menu {
+        min-width: 280px;
+        right: -10px;
+        bottom: 70px;
+        padding: 15px;
+    }
+    
+    .whatsapp-menu::before {
+        right: 25px;
+    }
+    
+    .whatsapp-header {
+        margin-bottom: 15px;
+        padding-bottom: 15px;
+    }
+    
+    .whatsapp-header img {
+        width: 44px;
+        height: 44px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+    }
+    
+    .conversion h2 {
+        font-size: 1.8rem;
+    }
+    
+    .conversion p {
+        font-size: 1rem;
+    }
+    
+    .hero-image-container {
+        height: 280px;
+    }
+    
+    .logo {
+        font-size: 1.5rem;
+    }
+    
+    .logo i {
+        font-size: 1.3rem;
+    }
+    
+    .service-icon {
+        font-size: 2.2rem;
+        padding: 15px;
+    }
+    
+    .service-card h3 {
+        font-size: 1.5rem;
+    }
+    
+    .footer-grid {
+        gap: 30px;
+    }
+    
+    .footer-col h4 {
+        font-size: 1.1rem;
+    }
+    
+    .copyright {
+        font-size: 0.8rem;
+    }
+    
+    .whatsapp-menu {
+        min-width: 260px;
+        right: -15px;
+    }
+    
+    .whatsapp-menu::before {
+        right: 30px;
+    }
+}
+
+/* Mobile Touch Improvements */
+@media (hover: none) and (pointer: coarse) {
+    .btn:hover::before {
+        width: 0;
+        height: 0;
+    }
+    
+    .btn:hover {
+        transform: none;
+    }
+    
+    .card:hover {
+        transform: translateY(-4px);
+    }
+    
+    .stat-card:hover {
+        transform: translateY(-3px);
+    }
+    
+    .whatsapp-float:active .whatsapp-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+    
+    .whatsapp-main:active {
+        transform: scale(1.1);
+    }
+}
+
+/* Prevent zoom on input focus in mobile */
+@media (max-width: 768px) {
+    input, select, textarea {
+        font-size: 16px !important;
+    }
+}
+
+/* Smooth scrolling for iOS */
+@media (max-width: 768px) {
+    html {
+        -webkit-overflow-scrolling: touch;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER PREMIUM -->
+<header class="header" id="header">
+    <div class="container">
+        <nav class="nav">
+            <a href="#" class="logo">
+                <i class="fas fa-balance-scale"></i>
+                Dr. <span>Marco Antonio</span>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <div class="menu-overlay" id="menuOverlay"></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#autoridade">Autoridade</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#agendamento">Agendamento</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="inicio">
+    <div class="container">
+        <div class="hero-container">
+            <div class="hero-content fade-in">
+                <h1>Proteção Jurídica <span class="highlight">Exclusiva</span> para Patrimônios de Alto Valor</h1>
+                <p class="hero-subtitle">Advocacia estratégica especializada na preservação e crescimento de patrimônios familiares e empresariais. Atuação discreta e resultados excepcionais com mais de 25 anos de expertise.</p>
+                <div class="hero-cta">
+                    <a href="#agendamento" class="btn btn-primary">
+                        <i class="fas fa-calendar-check"></i>
+                        <span>Consultoria Inicial</span>
+                    </a>
+                    <a href="#autoridade" class="btn">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Ver Credenciais</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image-container">
+                <div class="hero-image-frame gold-border">
+                    <img src="https://i.postimg.cc/qvwRKKTS/Copilot-20251220-162247.png" alt="Dr. Marco Antonio - Advogado">
+                </div>
+                <div class="hero-image-decoration"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<hr class="gold-divider">
+
+<!-- AUTHORITY SECTION -->
+<section class="authority" id="autoridade">
+    <div class="container">
+        <h2 class="section-title">Autoridade <span class="highlight">Reconhecida</span></h2>
+        
+        <div class="stats-grid">
+            <div class="stat-card card">
+                <span class="stat-number">25+</span>
+                <span class="stat-label">Anos de Experiência</span>
+            </div>
+            <div class="stat-card card">
+                <span class="stat-number">R$ 2B+</span>
+                <span class="stat-label">Patrimônios Protegidos</span>
+            </div>
+            <div class="stat-card card">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Sigilo Garantido</span>
+            </div>
+            <div class="stat-card card">
+                <span class="stat-number">24/7</span>
+                <span class="stat-label">Assessoria Dedicada</span>
+            </div>
+        </div>
+        
+        <div class="credentials">
+            <div class="credential-item card">
+                <i class="fas fa-award"></i>
+                <h3>Prêmio Elite Jurídico 2024</h3>
+                <p>Reconhecimento por excelência em Direito Patrimonial</p>
+            </div>
+            <div class="credential-item card">
+                <i class="fas fa-book"></i>
+                <h3>Doutorado em Direito</h3>
+                <p>Universidade de Harvard - Especialização em Trusts</p>
+            </div>
+            <div class="credential-item card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Segurança Máxima</h3>
+                <p>Protocolos de sigilo bancário-suíço equivalentes</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services" id="servicos">
+    <div class="container">
+        <h2 class="section-title">Serviços <span class="highlight">Exclusivos</span></h2>
+        
+        <div class="services-grid">
+            <div class="service-card card">
+                <div class="service-icon">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <h3>Proteção Patrimonial</h3>
+                <p>Estruturas legais avançadas para blindagem de ativos e sucessão familiar estratégica.</p>
+                <ul class="service-features">
+                    <li>Trusts internacionais</li>
+                    <li>Holdings familiares</li>
+                    <li>Planejamento sucessório</li>
+                    <li>Offshore strategies</li>
+                </ul>
+            </div>
+            
+            <div class="service-card card">
+                <div class="service-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <h3>Consultoria Empresarial</h3>
+                <p>Assessoria jurídica estratégica para empresas de alto faturamento e expansão global.</p>
+                <ul class="service-features">
+                    <li>Fusões e aquisições</li>
+                    <li>Due diligence premium</li>
+                    <li>Contratos complexos</li>
+                    <li>Compliance internacional</li>
+                </ul>
+            </div>
+            
+            <div class="service-card card">
+                <div class="service-icon">
+                    <i class="fas fa-user-shield"></i>
+                </div>
+                <h3>Defesa de Alto Impacto</h3>
+                <p>Atuação em litígios de grande complexidade e repercussão nacional e internacional.</p>
+                <ul class="service-features">
+                    <li>Litígios corporativos</li>
+                    <li>Arbitragem internacional</li>
+                    <li>Recuperação de ativos</li>
+                    <li>Crises empresariais</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONVERSION SECTION -->
+<section class="conversion">
+    <div class="container">
+        <div class="conversion-content fade-in">
+            <h2>Sua Tranquilidade <span class="highlight">Jurídica</span> Começa Aqui</h2>
+            <p>Agende uma consulta confidencial e descubra como proteger e potencializar seu patrimônio com estratégias jurídicas de elite.</p>
+            <div class="cta-buttons">
+                <a href="#agendamento" class="btn btn-primary">
+                    <i class="fas fa-video"></i>
+                    <span>Consultoria Virtual</span>
+                </a>
+                <a href="https://wa.me/5547991436834?text=Olá,%20gostaria%20de%20informações%20sobre%20proteção%20patrimonial" class="btn" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Falar no WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SCHEDULING SECTION -->
+<section class="scheduling" id="agendamento">
+    <div class="container">
+        <h2 class="section-title">Agendamento <span class="highlight">Exclusivo</span></h2>
+        
+        <div class="scheduling-grid">
+            <div class="card">
+                <h3 style="margin-bottom: 32px;">Solicitar Consultoria</h3>
+                <form id="agendamentoForm" onsubmit="enviarAgendamento(event)">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo *</label>
+                        <input type="text" id="nome" class="form-control" required placeholder="Como deseja ser chamado">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">E-mail Corporativo *</label>
+                        <input type="email" id="email" class="form-control" required placeholder="seu@email.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telefone">Telefone para Contato *</label>
+                        <input type="tel" id="telefone" class="form-control" required placeholder="(xx) xxxxx-xxxx">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="assunto">Natureza da Consulta *</label>
+                        <select id="assunto" class="form-control" required>
+                            <option value="">Selecione um assunto</option>
+                            <option value="patrimonial">Proteção Patrimonial</option>
+                            <option value="empresarial">Consultoria Empresarial</option>
+                            <option value="defesa">Defesa Jurídica</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 20px;">
+                        <i class="fas fa-paper-plane"></i>
+                        <span>Solicitar Agendamento Confidencial</span>
+                    </button>
+                </form>
+            </div>
+            
+            <div class="payment-info">
+                <h3 style="margin-bottom: 24px;">Formas de Pagamento</h3>
+                <p style="color: var(--brown-light); margin-bottom: 32px;">Aceitamos todas as principais formas de pagamento para sua conveniência.</p>
+                
+                <div class="payment-methods">
+                    <div class="payment-method">
+                        <h4><i class="fas fa-qrcode"></i> PIX Instantâneo</h4>
+                        <p id="pix-chave" style="font-size: 1.2rem; color: var(--gold); margin: 10px 0;">47991436834</p>
+                        <p style="color: var(--brown-light); font-size: 0.9rem;">Chave Pix (Telefone)</p>
+                        <button type="button" class="btn" onclick="copiarPix()" style="margin-top: 16px;">
+                            <i class="fas fa-copy"></i>
+                            <span>Copiar Chave PIX</span>
+                        </button>
+                    </div>
+                    
+                    <div class="payment-method">
+                        <h4><i class="fas fa-credit-card"></i> Cartão de Crédito</h4>
+                        <p style="color: var(--brown-light); margin: 10px 0;">Pagamento seguro via Stripe</p>
+                        <a href="https://buy.stripe.com/test_28E6oAaNh8KA1eudlEejK02" class="btn" target="_blank" style="margin-top: 16px;">
+                            <i class="fas fa-lock"></i>
+                            <span>Pagar com Cartão</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="contato">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Dr. Marco Antonio</h4>
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Paulista, 2000 - São Paulo/SP</p>
+                    <p><i class="fas fa-phone"></i> (11) 99999-9999</p>
+                    <p><i class="fas fa-envelope"></i> contato@drmarcoantonio.com.br</p>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Áreas de Atuação</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Direito Patrimonial</a></li>
+                    <li><a href="#">Direito Empresarial</a></li>
+                    <li><a href="#">Direito Internacional</a></li>
+                    <li><a href="#">Sucessões Familiares</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Recursos</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Artigos Exclusivos</a></li>
+                    <li><a href="#">Jurisprudência</a></li>
+                    <li><a href="#">Legislação Atualizada</a></li>
+                    <li><a href="#">FAQ Premium</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Confiança & Segurança</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Política de Privacidade</a></li>
+                    <li><a href="#">Termos de Uso</a></li>
+                    <li><a href="#">Sigilo Absoluto</a></li>
+                    <li><a href="#">Certificações</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>© 2024 Dr. Marco Antonio Advocacia de Alto Valor. Todos os direitos reservados. OAB/SP 123.456</p>
+            <p style="margin-top: 10px; font-size: 0.8rem;">Desenvolvido com exclusividade para clientes premium</p>
+        </div>
+    </div>
+</footer>
+
+<!-- WHATSAPP FLOATING PREMIUM -->
+<div class="whatsapp-float">
+    <div class="whatsapp-menu">
+        <div class="whatsapp-header">
+            <img src="https://i.postimg.cc/qvwRKKTS/Copilot-20251220-162247.png" alt="Dr. Marco Antonio">
+            <div>
+                <h4>Dr. Marco Antonio</h4>
+                <p>Advogado Patrimonial</p>
+                <div class="whatsapp-status">
+                    <i class="fas fa-circle"></i>
+                    <span>Online • Responde rápido</span>
+                </div>
+            </div>
+        </div>
+        <a href="https://wa.me/5547991436834?text=Olá Dr. Marco Antonio, gostaria de agendar uma consultoria sobre proteção patrimonial." target="_blank">
+            <i class="fas fa-calendar-alt"></i>
+            <div>
+                <strong>Agendar Consultoria</strong>
+                <small>Horários disponíveis esta semana</small>
+            </div>
+        </a>
+        <a href="https://wa.me/5547991436834?text=Olá Dr. Marco Antonio, tenho dúvidas sobre proteção patrimonial e gostaria de mais informações." target="_blank">
+            <i class="fas fa-question-circle"></i>
+            <div>
+                <strong>Tirar Dúvidas</strong>
+                <small>Informações sobre serviços</small>
+            </div>
+        </a>
+        <a href="https://wa.me/5547991436834?text=Olá Dr. Marco Antonio, preciso de informações sobre formas de pagamento para consultoria." target="_blank">
+            <i class="fas fa-credit-card"></i>
+            <div>
+                <strong>Informações de Pagamento</strong>
+                <small>PIX, cartão e outras opções</small>
+            </div>
+        </a>
+        <a href="https://wa.me/5547991436834?text=Olá Dr. Marco Antonio, preciso de uma consultoria urgente sobre proteção de ativos." target="_blank">
+            <i class="fas fa-exclamation-circle"></i>
+            <div>
+                <strong>Assunto Urgente</strong>
+                <small>Atendimento prioritário</small>
+            </div>
+        </a>
+    </div>
+    <div class="whatsapp-main">
+        <i class="fab fa-whatsapp"></i>
+        <div class="whatsapp-profile">
+            <img src="https://i.postimg.cc/qvwRKKTS/Copilot-20251220-162247.png" alt="Foto Dr. Marco Antonio">
+        </div>
+    </div>
+</div>
+
+<script>
+// Mobile menu functionality
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const navLinks = document.getElementById('navLinks');
+const menuOverlay = document.getElementById('menuOverlay');
+
+mobileMenuBtn.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+    menuOverlay.classList.toggle('active');
+    mobileMenuBtn.innerHTML = navLinks.classList.contains('active') 
+        ? '<i class="fas fa-times"></i>' 
+        : '<i class="fas fa-bars"></i>';
+});
+
+menuOverlay.addEventListener('click', () => {
+    navLinks.classList.remove('active');
+    menuOverlay.classList.remove('active');
+    mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+});
+
+// Close menu when clicking on a link
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        menuOverlay.classList.remove('active');
+        mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+    });
+});
+
+// Header scroll effect
+window.addEventListener('scroll', function() {
+    const header = document.getElementById('header');
+    if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+    } else {
+        header.classList.remove('scrolled');
+    }
+});
+
+// Copy PIX function
+function copiarPix() {
+    const pix = document.getElementById('pix-chave').innerText;
+    navigator.clipboard.writeText(pix).then(function() {
+        // Create custom notification
+        const notification = document.createElement('div');
+        notification.style.cssText = `
+            position: fixed;
+            top: 100px;
+            right: 20px;
+            left: 20px;
+            background: linear-gradient(135deg, var(--gold) 0%, #B8941F 100%);
+            color: var(--brown-dark);
+            padding: 15px 20px;
+            border-radius: 10px;
+            font-weight: 600;
+            z-index: 10000;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            animation: slideIn 0.3s ease;
+            text-align: center;
+            font-size: 0.95rem;
+        `;
+        notification.innerHTML = '<i class="fas fa-check-circle"></i> Chave PIX copiada com sucesso!';
+        document.body.appendChild(notification);
+        
+        setTimeout(() => {
+            notification.style.animation = 'slideOut 0.3s ease';
+            setTimeout(() => notification.remove(), 300);
+        }, 2000);
+    });
+}
+
+// Schedule submission function
+function enviarAgendamento(e) {
+    e.preventDefault();
+    
+    const nome = document.getElementById('nome').value;
+    const email = document.getElementById('email').value;
+    const telefone = document.getElementById('telefone').value;
+    const assunto = document.getElementById('assunto').value;
+    
+    const msg = `Olá Dr. Marco Antonio, gostaria de solicitar uma consultoria.%0A%0A*Nome:* ${nome}%0A*E-mail:* ${email}%0A*Telefone:* ${telefone}%0A*Assunto:* ${assunto}%0A%0APor favor, entre em contato para confirmar a disponibilidade.`;
+    
+    window.open('https://wa.me/5547991436834?text=' + msg, '_blank');
+    
+    // Reset form with animation
+    const form = document.getElementById('agendamentoForm');
+    form.style.opacity = '0.5';
+    form.style.transform = 'translateY(20px)';
+    
+    setTimeout(() => {
+        form.reset();
+        form.style.opacity = '1';
+        form.style.transform = 'translateY(0)';
+    }, 300);
+}
+
+// Fade in animations on scroll
+const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('fade-in');
+        }
+    });
+}, observerOptions);
+
+// Observe elements for animation
+document.querySelectorAll('.card, .section-title, .hero-content, .conversion-content, .stat-card').forEach((el) => {
+    observer.observe(el);
+});
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+            window.scrollTo({
+                top: targetElement.offsetTop - 80,
+                behavior: 'smooth'
+            });
+        }
+    });
+});
+
+// Add slideIn animation for notification
+const style = document.createElement('style');
+style.textContent = `
+    @keyframes slideIn {
+        from { transform: translateX(100%); opacity: 0; }
+        to { transform: translateX(0); opacity: 1; }
+    }
+    @keyframes slideOut {
+        from { transform: translateX(0); opacity: 1; }
+        to { transform: translateX(100%); opacity: 0; }
+    }
+`;
+document.head.appendChild(style);
+
+// Prevent zoom on input focus in iOS
+document.addEventListener('DOMContentLoaded', function() {
+    if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
+        document.addEventListener('focus', function(e) {
+            if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT' || e.target.tagName === 'TEXTAREA') {
+                document.body.style.zoom = '0.99';
+            }
+        }, true);
+        
+        document.addEventListener('blur', function(e) {
+            if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT' || e.target.tagName === 'TEXTAREA') {
+                document.body.style.zoom = '1';
+            }
+        }, true);
+    }
+});
+
+// Touch improvements for mobile
+if ('ontouchstart' in window) {
+    document.documentElement.classList.add('touch-device');
+}
+</script>
+
+</body>
+</html>
